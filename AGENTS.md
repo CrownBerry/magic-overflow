@@ -8,6 +8,7 @@
 - `pack/` stores compendium data (currently `pack/talents.json`).
 - `system.json` is the FoundryVTT manifest and version source of truth.
 - `docs/mo.pdf` contains the rules reference.
+- `docs/implementation-checklist.md` tracks what is implemented vs. missing or needing changes.
 
 ## Build, Test, and Development Commands
 This repo does not define build or test scripts (no `package.json`/`Makefile`). Development is typically done by linking the repository into a local FoundryVTT `Data/systems/` directory and reloading Foundry.
