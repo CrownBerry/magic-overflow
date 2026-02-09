@@ -98,9 +98,7 @@ export class MagicOverflowActorData extends TypeDataModel {
           create: wordsField(),
           transform: wordsField()
         }),
-        spells: new fields.ArrayField(new fields.DataField({ model: MagicOverflowSpellData }))
       }),
-      talents: new fields.ArrayField(new fields.DataField({ model: MagicOverflowTalentData })),
       money: new fields.SchemaField({
         value: new fields.NumberField({ initial: 3 }),
         max: new fields.NumberField({ initial: 7 })
